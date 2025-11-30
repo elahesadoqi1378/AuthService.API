@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Miko.Presentation.Api.props" />
+</Project>

@@ -1,0 +1,12 @@
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Core\Miko.Domain.Core\bin\Debug\net8.0\Miko.Domain.Core.deps.json
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Core\Miko.Domain.Core\bin\Debug\net8.0\Miko.Domain.Core.dll
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Core\Miko.Domain.Core\bin\Debug\net8.0\Miko.Domain.Core.pdb
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Core\Miko.Domain.Core\obj\Debug\net8.0\Miko.Domain.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Core\Miko.Domain.Core\obj\Debug\net8.0\Miko.Domain.Core.AssemblyInfoInputs.cache
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Core\Miko.Domain.Core\obj\Debug\net8.0\Miko.Domain.Core.AssemblyInfo.cs
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Core\Miko.Domain.Core\obj\Debug\net8.0\Miko.Domain.Core.csproj.CoreCompileInputs.cache
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Core\Miko.Domain.Core\obj\Debug\net8.0\Miko.Domain.Core.dll
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Core\Miko.Domain.Core\obj\Debug\net8.0\refint\Miko.Domain.Core.dll
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Core\Miko.Domain.Core\obj\Debug\net8.0\Miko.Domain.Core.pdb
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Core\Miko.Domain.Core\obj\Debug\net8.0\ref\Miko.Domain.Core.dll
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Core\Miko.Domain.Core\obj\Debug\net8.0\Miko.Domain.Core.csproj.AssemblyReference.cache

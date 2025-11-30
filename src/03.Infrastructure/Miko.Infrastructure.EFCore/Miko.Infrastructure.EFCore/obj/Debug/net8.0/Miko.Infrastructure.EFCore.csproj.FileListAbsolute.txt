@@ -1,0 +1,17 @@
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\bin\Debug\net8.0\Miko.Infrastructure.EFCore.deps.json
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\bin\Debug\net8.0\Miko.Infrastructure.EFCore.runtimeconfig.json
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\bin\Debug\net8.0\Miko.Infrastructure.EFCore.dll
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\bin\Debug\net8.0\Miko.Infrastructure.EFCore.pdb
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\bin\Debug\net8.0\Miko.Domain.Core.dll
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\bin\Debug\net8.0\Miko.Domain.Core.pdb
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\obj\Debug\net8.0\Miko.Infrastructure.EFCore.csproj.AssemblyReference.cache
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\obj\Debug\net8.0\Miko.Infrastructure.EFCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\obj\Debug\net8.0\Miko.Infrastructure.EFCore.AssemblyInfoInputs.cache
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\obj\Debug\net8.0\Miko.Infrastructure.EFCore.AssemblyInfo.cs
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\obj\Debug\net8.0\Miko.Infrastructure.EFCore.csproj.CoreCompileInputs.cache
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\obj\Debug\net8.0\Miko.Inf.8BF12414.Up2Date
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\obj\Debug\net8.0\Miko.Infrastructure.EFCore.dll
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\obj\Debug\net8.0\refint\Miko.Infrastructure.EFCore.dll
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\obj\Debug\net8.0\Miko.Infrastructure.EFCore.pdb
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\obj\Debug\net8.0\Miko.Infrastructure.EFCore.genruntimeconfig.cache
+C:\Users\sadoughi.el\source\repos\Miko\src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\obj\Debug\net8.0\ref\Miko.Infrastructure.EFCore.dll

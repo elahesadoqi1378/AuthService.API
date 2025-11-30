@@ -1,0 +1,76 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{AB6DF41E-6DAB-48F0-833B-16CA5C60B27B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "04.Presentation", "04.Presentation", "{24511B6D-BB54-4AF5-9C97-703B2BFFF2A3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "03.Infrastructure", "03.Infrastructure", "{EF2A11DD-7A77-4592-A9A4-2FDE56AD9D10}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01.Domain", "01.Domain", "{9C9167C2-9227-45BD-A5EB-E0D19B98391C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{321F4321-CFD3-44B8-B15F-AFCFD9B5B792}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{FED51D21-26CC-47FD-9496-DAF8BB4ABCFB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2.Services", "2.Services", "{8A634573-6A69-4CA8-B84C-617989649D24}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Miko.Domain.Core", "src\01.Domain\Miko.Domain.Core\Miko.Domain.Core\Miko.Domain.Core.csproj", "{171792A8-3F28-427F-BFA9-C4AE194CADAD}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Miko.Infrastructure.EFCore", "src\03.Infrastructure\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore\Miko.Infrastructure.EFCore.csproj", "{1BC589B6-6584-464B-9E91-439C0A22CB5A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Miko.Presentation.Api", "src\04.Presentation\Miko.Presentation.Api\Miko.Presentation.Api\Miko.Presentation.Api.csproj", "{CFD67748-B13D-481C-A917-D8D4F0F324D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Miko.Domain.Services", "src\01.Domain\Miko.Domain.Services\Miko.Domain.Services\Miko.Domain.Services\Miko.Domain.Services.csproj", "{781131F4-4899-4E1D-9A4B-5E32379C8848}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Miko.Domain.AppServices", "src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\Miko.Domain.AppServices.csproj", "{2962F336-822B-47F5-B024-5D41483855EE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{171792A8-3F28-427F-BFA9-C4AE194CADAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{171792A8-3F28-427F-BFA9-C4AE194CADAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{171792A8-3F28-427F-BFA9-C4AE194CADAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{171792A8-3F28-427F-BFA9-C4AE194CADAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1BC589B6-6584-464B-9E91-439C0A22CB5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BC589B6-6584-464B-9E91-439C0A22CB5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BC589B6-6584-464B-9E91-439C0A22CB5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BC589B6-6584-464B-9E91-439C0A22CB5A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CFD67748-B13D-481C-A917-D8D4F0F324D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFD67748-B13D-481C-A917-D8D4F0F324D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFD67748-B13D-481C-A917-D8D4F0F324D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CFD67748-B13D-481C-A917-D8D4F0F324D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{781131F4-4899-4E1D-9A4B-5E32379C8848}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{781131F4-4899-4E1D-9A4B-5E32379C8848}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{781131F4-4899-4E1D-9A4B-5E32379C8848}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{781131F4-4899-4E1D-9A4B-5E32379C8848}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2962F336-822B-47F5-B024-5D41483855EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2962F336-822B-47F5-B024-5D41483855EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2962F336-822B-47F5-B024-5D41483855EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2962F336-822B-47F5-B024-5D41483855EE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{24511B6D-BB54-4AF5-9C97-703B2BFFF2A3} = {AB6DF41E-6DAB-48F0-833B-16CA5C60B27B}
+		{EF2A11DD-7A77-4592-A9A4-2FDE56AD9D10} = {AB6DF41E-6DAB-48F0-833B-16CA5C60B27B}
+		{9C9167C2-9227-45BD-A5EB-E0D19B98391C} = {AB6DF41E-6DAB-48F0-833B-16CA5C60B27B}
+		{321F4321-CFD3-44B8-B15F-AFCFD9B5B792} = {9C9167C2-9227-45BD-A5EB-E0D19B98391C}
+		{FED51D21-26CC-47FD-9496-DAF8BB4ABCFB} = {9C9167C2-9227-45BD-A5EB-E0D19B98391C}
+		{8A634573-6A69-4CA8-B84C-617989649D24} = {AB6DF41E-6DAB-48F0-833B-16CA5C60B27B}
+		{171792A8-3F28-427F-BFA9-C4AE194CADAD} = {321F4321-CFD3-44B8-B15F-AFCFD9B5B792}
+		{1BC589B6-6584-464B-9E91-439C0A22CB5A} = {EF2A11DD-7A77-4592-A9A4-2FDE56AD9D10}
+		{CFD67748-B13D-481C-A917-D8D4F0F324D1} = {24511B6D-BB54-4AF5-9C97-703B2BFFF2A3}
+		{781131F4-4899-4E1D-9A4B-5E32379C8848} = {FED51D21-26CC-47FD-9496-DAF8BB4ABCFB}
+		{2962F336-822B-47F5-B024-5D41483855EE} = {FED51D21-26CC-47FD-9496-DAF8BB4ABCFB}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {46C2B458-71B8-4463-B2E9-E73D15EDF3FA}
+	EndGlobalSection
+EndGlobal

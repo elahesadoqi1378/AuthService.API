@@ -1,0 +1,17 @@
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\bin\Debug\net8.0\Miko.Domain.AppServices.deps.json
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\bin\Debug\net8.0\Miko.Domain.AppServices.dll
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\bin\Debug\net8.0\Miko.Domain.AppServices.pdb
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\bin\Debug\net8.0\Miko.Domain.Core.dll
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\bin\Debug\net8.0\Miko.Infrastructure.EFCore.dll
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\bin\Debug\net8.0\Miko.Infrastructure.EFCore.pdb
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\bin\Debug\net8.0\Miko.Domain.Core.pdb
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\obj\Debug\net8.0\Miko.Domain.AppServices.csproj.AssemblyReference.cache
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\obj\Debug\net8.0\Miko.Domain.AppServices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\obj\Debug\net8.0\Miko.Domain.AppServices.AssemblyInfoInputs.cache
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\obj\Debug\net8.0\Miko.Domain.AppServices.AssemblyInfo.cs
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\obj\Debug\net8.0\Miko.Domain.AppServices.csproj.CoreCompileInputs.cache
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\obj\Debug\net8.0\Miko.Dom.9886B19A.Up2Date
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\obj\Debug\net8.0\Miko.Domain.AppServices.dll
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\obj\Debug\net8.0\refint\Miko.Domain.AppServices.dll
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\obj\Debug\net8.0\Miko.Domain.AppServices.pdb
+C:\Users\sadoughi.el\source\repos\Miko\src\01.Domain\Miko.Domain.Services\Miko.Domain.ApplicationServices\Miko.Domain.AppServices\obj\Debug\net8.0\ref\Miko.Domain.AppServices.dll

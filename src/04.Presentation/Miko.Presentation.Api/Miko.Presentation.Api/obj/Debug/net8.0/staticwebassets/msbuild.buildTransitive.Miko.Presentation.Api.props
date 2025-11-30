@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\Miko.Presentation.Api.props" />
+</Project>
